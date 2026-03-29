@@ -1,11 +1,11 @@
 # Parser Combinator
 
-Parser combinator library.
+Parser Combinator — zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
-python3 parser_combinator.py
+python3 parser_combinator.py --help
 ```
 
 ## License
